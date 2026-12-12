@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>FreeSilicon — Apple Silicon Apps by mbark foudda</title>
-  <meta name="description" content="Free Apple Silicon macOS apps and tools by mbark foudda. Download free utilities for Mac (M1/M2/M3/M4)." />
+  <title>CamOps — IP Camera Toolkit for macOS (Apple Silicon)</title>
+  <meta name="description" content="CamOps is a macOS Apple Silicon app by mbark foudda for IP camera discovery, RTSP testing, and live stream viewing." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
@@ -19,20 +19,14 @@
     <div class="container nav">
       <a class="brand" href="#">
         <span class="brand-mark">&gt;_</span>
-        <span class="brand-name">FREE<span class="accent">SILICON</span></span>
+        <span class="brand-name">CAM<span class="accent">OPS</span></span>
       </a>
       <nav class="nav-links">
-        <a href="#apps">Apps</a>
+        <a href="#features">Features</a>
         <a href="#install">Install</a>
-        <a href="#about">About</a>
-        <a class="btn btn-sm btn-outline" id="githubProfileLink" href="https://github.com/mbarkfoudda-hash" target="_blank" rel="noopener">
-          <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
-          GitHub
-        </a>
+        <a href="#source">Source</a>
+        <a class="btn btn-sm btn-outline" href="https://github.com/mbarkfoudda-hash/camops" target="_blank" rel="noopener">GitHub</a>
       </nav>
-      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
-        <span></span><span></span><span></span>
-      </button>
     </div>
   </header>
 
@@ -40,75 +34,97 @@
     <section class="hero">
       <div class="container hero-inner">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="dot"></span> BUILT FOR macOS / APPLE SILICON</p>
+          <p class="eyebrow"><span class="dot"></span> APPLE SILICON • macOS 13+ • IP CAMERAS</p>
           <h1>
-            <span class="hero-line">APPLE SILICON</span>
-            <span class="hero-line accent">APPS & TOOLS</span>
+            <span class="hero-line">CAMOPS</span>
+            <span class="hero-line accent">IP CAMERA TOOLKIT</span>
           </h1>
           <p class="hero-sub">
-            Free macOS apps built by <strong>mbark foudda</strong>. Hosted on <strong>FreeSilicon</strong>. 
-            Made for M1 / M2 / M3 / M4 Macs. Download, install, and use.
+            A macOS app by <strong>mbark foudda</strong> to discover IP cameras on your network, scan ports, test RTSP paths, and open live streams with <code>ffplay</code> / VLC.
           </p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#apps">Explore Apps</a>
-            <a class="btn btn-outline" href="#install">How to Install</a>
+            <a class="btn btn-primary" href="./downloads/CamOps-macOS-arm64.zip">Download for Mac (Apple Silicon)</a>
+            <a class="btn btn-outline" href="https://github.com/mbarkfoudda-hash/camops" target="_blank" rel="noopener">View Source Code</a>
           </div>
           <div class="hero-stats">
-            <div class="stat">
-              <div class="stat-num" id="statApps">1</div>
-              <div class="stat-label">Apps</div>
-            </div>
-            <div class="stat">
-              <div class="stat-num">ARM64</div>
-              <div class="stat-label">Apple Silicon</div>
-            </div>
-            <div class="stat">
-              <div class="stat-num">FREE</div>
-              <div class="stat-label">Open Downloads</div>
-            </div>
+            <div class="stat"><div class="stat-num">v1.2</div><div class="stat-label">Version</div></div>
+            <div class="stat"><div class="stat-num">ARM64</div><div class="stat-label">Apple Silicon</div></div>
+            <div class="stat"><div class="stat-num">RTSP</div><div class="stat-label">Camera Testing</div></div>
           </div>
         </div>
+
         <div class="hero-panel">
-          <div class="terminal-card">
-            <div class="terminal-top">
+          <div class="app-preview">
+            <div class="app-preview-top">
               <div class="term-dots"><span class="r"></span><span class="y"></span><span class="g"></span></div>
-              <div class="term-title">mbark@mac ~ %</div>
+              <div class="term-title">CamOps.app</div>
             </div>
-            <div class="terminal-body">
-<pre><code><span class="t-dim">$</span> <span class="t-cmd">uname -m</span>
-<span class="t-out">arm64</span>
-
-<span class="t-dim">$</span> <span class="t-cmd">ls ~/FreeSilicon</span>
-<span class="t-green">CamOps.app</span>   <span class="t-dim"># IP Camera toolkit</span>
-
-<span class="t-dim">$</span> <span class="t-cmd">echo "built by mbark foudda"</span>
-<span class="t-out">built by mbark foudda</span>
-
-<span class="t-dim">$</span> <span class="t-cmd blink">_</span></code></pre>
+            <div class="app-preview-body">
+              <img class="app-icon-big" src="icon.png" alt="CamOps app icon" />
+              <div class="preview-lines">
+                <div class="p-line"><span class="k">Target</span><span class="v">192.168.1.64</span></div>
+                <div class="p-line"><span class="k">Scan</span><span class="v ok">Devices found</span></div>
+                <div class="p-line"><span class="k">RTSP</span><span class="v ok">Path detected</span></div>
+                <div class="p-line"><span class="k">Stream</span><span class="v">ffplay (TCP)</span></div>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="apps">
+    <section class="section" id="features">
       <div class="container">
         <div class="section-head">
           <div>
-            <p class="eyebrow">/ DOWNLOADS</p>
-            <h2>Apps</h2>
-            <p class="section-sub">Apple Silicon apps ready to download. More coming soon.</p>
-          </div>
-          <div class="filter-row">
-            <button class="chip active" data-filter="all">All</button>
-            <button class="chip" data-filter="utility">Utility</button>
-            <button class="chip" data-filter="network">Network</button>
-            <button class="chip" data-filter="camera">Camera</button>
+            <p class="eyebrow">/ FEATURES</p>
+            <h2>Made for IP Camera Work</h2>
+            <p class="section-sub">Everything you need to find a camera, test it, and open the stream from one macOS app.</p>
           </div>
         </div>
 
-        <div class="apps-grid" id="appsGrid">
-          <!-- Apps rendered by script.js -->
+        <div class="apps-grid">
+          <article class="app-card featured">
+            <div class="card-top"><div class="app-icon">NET</div><div class="card-badges"><span class="badge badge-red">SCAN</span></div></div>
+            <h3 class="app-name">Network Discovery</h3>
+            <p class="app-desc">Scan the local network and list devices (IP/MAC/vendor). Helps you find the camera even if you don't know its IP.</p>
+            <div class="app-tags"><span class="tag">nmap</span><span class="tag">ARP</span><span class="tag">Ping sweep</span></div>
+          </article>
+
+          <article class="app-card">
+            <div class="card-top"><div class="app-icon">IP</div><div class="card-badges"><span class="badge badge-green">MANUAL</span></div></div>
+            <h3 class="app-name">Select or Enter IP</h3>
+            <p class="app-desc">Click a device from the list or type the camera IP manually, then set it as target for all actions.</p>
+            <div class="app-tags"><span class="tag">Manual IP</span><span class="tag">Target</span><span class="tag">Fast workflow</span></div>
+          </article>
+
+          <article class="app-card">
+            <div class="card-top"><div class="app-icon">RT</div><div class="card-badges"><span class="badge badge-red">RTSP</span></div></div>
+            <h3 class="app-name">RTSP Test & Auto-Find</h3>
+            <p class="app-desc">Build RTSP URLs, test streams with ffprobe, and auto-try common camera paths until a working one is found.</p>
+            <div class="app-tags"><span class="tag">RTSP</span><span class="tag">ffprobe</span><span class="tag">Hikvision/Dahua</span></div>
+          </article>
+
+          <article class="app-card">
+            <div class="card-top"><div class="app-icon">▶</div><div class="card-badges"><span class="badge badge-green">LIVE</span></div></div>
+            <h3 class="app-name">Open Live Stream</h3>
+            <p class="app-desc">Open the camera stream directly in ffplay (TCP) or VLC. Also take snapshots using ffmpeg.</p>
+            <div class="app-tags"><span class="tag">ffplay</span><span class="tag">VLC</span><span class="tag">Snapshot</span></div>
+          </article>
+
+          <article class="app-card">
+            <div class="card-top"><div class="app-icon">PT</div><div class="card-badges"><span class="badge">PORTS</span></div></div>
+            <h3 class="app-name">Port & Connectivity Checks</h3>
+            <p class="app-desc">Ping cameras and scan common ports like 80, 554, 8000, 8080, 8554, 37777 to confirm services.</p>
+            <div class="app-tags"><span class="tag">Ping</span><span class="tag">Port Scan</span><span class="tag">HTTP/RTSP</span></div>
+          </article>
+
+          <article class="app-card">
+            <div class="card-top"><div class="app-icon">>_</div><div class="card-badges"><span class="badge">LOG</span></div></div>
+            <h3 class="app-name">Built-in Terminal / Log</h3>
+            <p class="app-desc">See scan/test output in a built-in terminal panel and run quick commands when needed.</p>
+            <div class="app-tags"><span class="tag">Terminal</span><span class="tag">Debug</span><span class="tag">Logs</span></div>
+          </article>
         </div>
       </div>
     </section>
@@ -117,9 +133,9 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <p class="eyebrow">/ HOW TO</p>
+            <p class="eyebrow">/ INSTALL</p>
             <h2>Install on macOS</h2>
-            <p class="section-sub">Because the apps are not notarized with a paid Apple Developer account, macOS may block them the first time.</p>
+            <p class="section-sub">Download the app, unzip it, and allow it on first launch (unsigned app).</p>
           </div>
         </div>
 
@@ -127,57 +143,47 @@
           <div class="install-card">
             <div class="step-num">01</div>
             <h3>Download</h3>
-            <p>Download the <code>.zip</code> from the app card or from GitHub Releases, then unzip it.</p>
+            <p>Get the latest <code>CamOps-macOS-arm64.zip</code> from GitHub Releases.</p>
+            <p><a class="btn btn-sm btn-primary" href="./downloads/CamOps-macOS-arm64.zip">Download ZIP</a></p>
           </div>
           <div class="install-card">
             <div class="step-num">02</div>
-            <h3>Move to Applications</h3>
-            <p>Drag the <code>.app</code> into your <code>/Applications</code> folder (or keep it on Desktop).</p>
+            <h3>Move App</h3>
+            <p>Unzip and move <code>CamOps.app</code> to <code>/Applications</code> (or Desktop).</p>
           </div>
           <div class="install-card">
             <div class="step-num">03</div>
-            <h3>Allow the app</h3>
-            <p>If macOS blocks it, run this command in Terminal, then open the app:</p>
+            <h3>Allow & Run</h3>
+            <p>If macOS blocks it:</p>
             <div class="code-block">
-              <button class="copy-btn" data-copy="xattr -cr /Applications/CamOps.app&#10;open /Applications/CamOps.app">Copy</button>
 <pre><code>xattr -cr /Applications/CamOps.app
 open /Applications/CamOps.app</code></pre>
             </div>
-            <p class="muted small">Or: Right-click the app &rarr; <strong>Open</strong> &rarr; <strong>Open</strong>.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="about">
+    <section class="section" id="source">
       <div class="container about-wrap">
         <div class="about-card">
-          <p class="eyebrow">/ ABOUT</p>
-          <h2>mbark foudda</h2>
-          <p>
-            I build practical macOS tools for Apple Silicon. This site is where I publish my apps
-            so anyone can download and use them.
-          </p>
-          <div class="about-tags">
-            <span class="tag">Apple Silicon</span>
-            <span class="tag">macOS</span>
-            <span class="tag">Security Tools</span>
-            <span class="tag">Network</span>
-            <span class="tag">Open Source</span>
-          </div>
-          <div class="about-actions">
-            <a class="btn btn-outline" id="githubProfileLink2" href="https://github.com/mbarkfoudda-hash" target="_blank" rel="noopener">GitHub Profile</a>
+          <p class="eyebrow">/ OPEN SOURCE</p>
+          <h2>Source Code + Releases</h2>
+          <p>CamOps is published on GitHub with source code, build script, and downloadable releases.</p>
+          <div class="about-actions" style="display:flex; gap:12px; flex-wrap:wrap; margin-top:20px;">
+            <a class="btn btn-primary" href="https://github.com/mbarkfoudda-hash/camops/releases/latest" target="_blank" rel="noopener">Latest Release</a>
+            <a class="btn btn-outline" href="https://github.com/mbarkfoudda-hash/camops" target="_blank" rel="noopener">Source Code</a>
           </div>
         </div>
         <div class="about-card about-card-side">
-          <p class="eyebrow">/ FOR DEVELOPERS</p>
-          <h3>Want the source?</h3>
-          <p class="muted">Each app can have its own GitHub repository, releases, and source code. Use the GitHub button on any app card.</p>
-          <div class="mini-terminal">
-<pre><code><span class="t-dim"># clone an app repo</span>
-git clone https://github.com/mbarkfoudda-hash/camops.git
-cd camops
-open CamOps.app</code></pre>
+          <p class="eyebrow">/ AUTHOR</p>
+          <h3>mbark foudda</h3>
+          <p class="muted">CamOps — IP camera toolkit for macOS Apple Silicon.</p>
+          <div class="about-tags">
+            <span class="tag">Apple Silicon</span>
+            <span class="tag">macOS</span>
+            <span class="tag">IP Camera</span>
+            <span class="tag">RTSP</span>
           </div>
         </div>
       </div>
@@ -187,21 +193,19 @@ open CamOps.app</code></pre>
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-left">
-        <div class="brand-name">FREE<span class="accent">SILICON</span></div>
-        <p class="muted small">FreeSilicon — Apple Silicon apps by mbark foudda.</p>
+        <div class="brand-name">CAM<span class="accent">OPS</span></div>
+        <p class="muted small">IP Camera Toolkit for macOS (Apple Silicon) — by mbark foudda.</p>
       </div>
       <div class="footer-right">
-        <a id="githubProfileLink3" href="https://github.com/mbarkfoudda-hash" target="_blank" rel="noopener">GitHub</a>
-        <a href="#apps">Apps</a>
-        <a href="#install">Install</a>
+        <a href="https://github.com/mbarkfoudda-hash/camops" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://github.com/mbarkfoudda-hash/camops/releases/latest" target="_blank" rel="noopener">Download</a>
       </div>
     </div>
     <div class="container footer-bottom">
-      <span class="muted small">© <span id="year"></span> mbark foudda. FreeSilicon.</span>
-      <span class="muted small mono">made with &lt;code/&gt;</span>
+      <span class="muted small">© <span id="year"></span> mbark foudda.</span>
+      <span class="muted small mono">CamOps</span>
     </div>
   </footer>
-
-  <script src="script.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>

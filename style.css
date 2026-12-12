@@ -340,3 +340,20 @@ pre { margin: 0; white-space: pre-wrap; word-break: break-word; }
   .btn-row { grid-template-columns: 1fr; }
   .footer-inner, .footer-bottom { flex-direction: column; align-items: flex-start; }
 }
+
+/* CamOps landing additions */
+.app-preview {
+  background: #0d0f12; border: 1px solid #3a2323; border-radius: 12px; overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0,0,0,.35);
+}
+.app-preview-top {
+  display:flex; align-items:center; gap:14px; padding:12px 14px; background:#171a1f; border-bottom:1px solid #2a2f35;
+}
+.app-preview-body { padding: 26px; display:flex; gap:24px; align-items:center; }
+.app-icon-big { width: 150px; height: 150px; border-radius: 28px; border:1px solid #4a2525; box-shadow: 0 10px 30px rgba(255,45,45,.12); }
+.preview-lines { flex:1; display:grid; gap:10px; }
+.p-line { display:flex; justify-content:space-between; gap:16px; padding:10px 12px; background:#0a0c0e; border:1px solid #23282e; border-radius:6px; font-family: var(--mono); font-size: 0.8rem; }
+.p-line .k { color:#8f98a2; }
+.p-line .v { color:#f1f4f7; }
+.p-line .v.ok { color:#59ff93; }
+@media (max-width: 720px) { .app-preview-body { flex-direction:column; align-items:flex-start; } .app-icon-big { width:120px; height:120px; } }
