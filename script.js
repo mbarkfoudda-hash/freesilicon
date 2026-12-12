@@ -4,7 +4,7 @@
  * EDIT THIS SECTION when you publish on GitHub.
  */
 const SITE_CONFIG = {
-  githubUsername: "YOUR_GITHUB_USERNAME", // <-- بدل هادي ب username ديالك فـ GitHub
+  githubUsername: "mbarkfoudda-hash", // <-- بدل هادي ب username ديالك فـ GitHub
   repoName: "freesilicon",                  // <-- اسم الريبو لي غادي تحط فيه الموقع
   author: "mbark foudda"
 };
@@ -29,8 +29,8 @@ const APPS = [
     tags: ["RTSP", "ONVIF", "ffplay", "Scanner", "Network"],
     // Local download works now. After GitHub release, you can switch to the release URL.
     downloadUrl: "./downloads/CamOps-macOS-arm64.zip",
-    repoUrl: "https://github.com/YOUR_GITHUB_USERNAME/camops",
-    releaseUrl: "https://github.com/YOUR_GITHUB_USERNAME/camops/releases/latest",
+    repoUrl: "https://github.com/mbarkfoudda-hash/camops",
+    releaseUrl: "https://github.com/mbarkfoudda-hash/camops/releases/latest",
     size: "240 KB",
     updated: "2026"
   }

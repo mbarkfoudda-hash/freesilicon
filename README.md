@@ -21,7 +21,7 @@ git init
 git add .
 git commit -m "Initial MBARK APPS site"
 git branch -M main
-git remote add origin https://github.com/YOUR_GITHUB_USERNAME/freesilicon.git
+git remote add origin https://github.com/mbarkfoudda-hash/freesilicon.git
 git push -u origin main
 ```
 
@@ -30,7 +30,7 @@ Then in GitHub:
 - Branch: `main` / folder: `/ (root)`
 
 Your site will be live at:
-`https://YOUR_GITHUB_USERNAME.github.io/freesilicon/`
+`https://mbarkfoudda-hash.github.io/freesilicon/`
 
 ## Publish app download (Releases)
 For each app (example: CamOps):
