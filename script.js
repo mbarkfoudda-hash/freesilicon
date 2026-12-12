@@ -27,8 +27,7 @@ const APPS = [
     icon: "camera",
     description: "IP camera operations toolkit for Mac. Scan your local network, find devices, pick or enter camera IP manually, test ports, auto-detect RTSP paths, and open streams with ffplay/VLC. Includes snapshot and a built-in terminal/log.",
     tags: ["RTSP", "ONVIF", "ffplay", "Scanner", "Network"],
-    // Local download works now. After GitHub release, you can switch to the release URL.
-    downloadUrl: "./downloads/CamOps-macOS-arm64.zip",
+    downloadUrl: "https://github.com/mbarkfoudda-hash/camops/releases/latest/download/CamOps-macOS-arm64.zip",
     repoUrl: "https://github.com/mbarkfoudda-hash/camops",
     releaseUrl: "https://github.com/mbarkfoudda-hash/camops/releases/latest",
     size: "240 KB",
