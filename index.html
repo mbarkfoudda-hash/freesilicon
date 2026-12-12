@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FreeSilicon — Apple Silicon Apps by mbark foudda</title>
+  <meta name="description" content="Free Apple Silicon macOS apps and tools by mbark foudda. Download free utilities for Mac (M1/M2/M3/M4)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <div class="glow glow-red"></div>
+  <div class="glow glow-green"></div>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#">
+        <span class="brand-mark">&gt;_</span>
+        <span class="brand-name">FREE<span class="accent">SILICON</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#apps">Apps</a>
+        <a href="#install">Install</a>
+        <a href="#about">About</a>
+        <a class="btn btn-sm btn-outline" id="githubProfileLink" href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+          GitHub
+        </a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot"></span> BUILT FOR macOS / APPLE SILICON</p>
+          <h1>
+            <span class="hero-line">APPLE SILICON</span>
+            <span class="hero-line accent">APPS & TOOLS</span>
+          </h1>
+          <p class="hero-sub">
+            Free macOS apps built by <strong>mbark foudda</strong>. Hosted on <strong>FreeSilicon</strong>. 
+            Made for M1 / M2 / M3 / M4 Macs. Download, install, and use.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#apps">Explore Apps</a>
+            <a class="btn btn-outline" href="#install">How to Install</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <div class="stat-num" id="statApps">1</div>
+              <div class="stat-label">Apps</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num">ARM64</div>
+              <div class="stat-label">Apple Silicon</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num">FREE</div>
+              <div class="stat-label">Open Downloads</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-panel">
+          <div class="terminal-card">
+            <div class="terminal-top">
+              <div class="term-dots"><span class="r"></span><span class="y"></span><span class="g"></span></div>
+              <div class="term-title">mbark@mac ~ %</div>
+            </div>
+            <div class="terminal-body">
+<pre><code><span class="t-dim">$</span> <span class="t-cmd">uname -m</span>
+<span class="t-out">arm64</span>
+
+<span class="t-dim">$</span> <span class="t-cmd">ls ~/FreeSilicon</span>
+<span class="t-green">CamOps.app</span>   <span class="t-dim"># IP Camera toolkit</span>
+
+<span class="t-dim">$</span> <span class="t-cmd">echo "built by mbark foudda"</span>
+<span class="t-out">built by mbark foudda</span>
+
+<span class="t-dim">$</span> <span class="t-cmd blink">_</span></code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="apps">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">/ DOWNLOADS</p>
+            <h2>Apps</h2>
+            <p class="section-sub">Apple Silicon apps ready to download. More coming soon.</p>
+          </div>
+          <div class="filter-row">
+            <button class="chip active" data-filter="all">All</button>
+            <button class="chip" data-filter="utility">Utility</button>
+            <button class="chip" data-filter="network">Network</button>
+            <button class="chip" data-filter="camera">Camera</button>
+          </div>
+        </div>
+
+        <div class="apps-grid" id="appsGrid">
+          <!-- Apps rendered by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="install">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">/ HOW TO</p>
+            <h2>Install on macOS</h2>
+            <p class="section-sub">Because the apps are not notarized with a paid Apple Developer account, macOS may block them the first time.</p>
+          </div>
+        </div>
+
+        <div class="install-grid">
+          <div class="install-card">
+            <div class="step-num">01</div>
+            <h3>Download</h3>
+            <p>Download the <code>.zip</code> from the app card or from GitHub Releases, then unzip it.</p>
+          </div>
+          <div class="install-card">
+            <div class="step-num">02</div>
+            <h3>Move to Applications</h3>
+            <p>Drag the <code>.app</code> into your <code>/Applications</code> folder (or keep it on Desktop).</p>
+          </div>
+          <div class="install-card">
+            <div class="step-num">03</div>
+            <h3>Allow the app</h3>
+            <p>If macOS blocks it, run this command in Terminal, then open the app:</p>
+            <div class="code-block">
+              <button class="copy-btn" data-copy="xattr -cr /Applications/CamOps.app&#10;open /Applications/CamOps.app">Copy</button>
+<pre><code>xattr -cr /Applications/CamOps.app
+open /Applications/CamOps.app</code></pre>
+            </div>
+            <p class="muted small">Or: Right-click the app &rarr; <strong>Open</strong> &rarr; <strong>Open</strong>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container about-wrap">
+        <div class="about-card">
+          <p class="eyebrow">/ ABOUT</p>
+          <h2>mbark foudda</h2>
+          <p>
+            I build practical macOS tools for Apple Silicon. This site is where I publish my apps
+            so anyone can download and use them.
+          </p>
+          <div class="about-tags">
+            <span class="tag">Apple Silicon</span>
+            <span class="tag">macOS</span>
+            <span class="tag">Security Tools</span>
+            <span class="tag">Network</span>
+            <span class="tag">Open Source</span>
+          </div>
+          <div class="about-actions">
+            <a class="btn btn-outline" id="githubProfileLink2" href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank" rel="noopener">GitHub Profile</a>
+          </div>
+        </div>
+        <div class="about-card about-card-side">
+          <p class="eyebrow">/ FOR DEVELOPERS</p>
+          <h3>Want the source?</h3>
+          <p class="muted">Each app can have its own GitHub repository, releases, and source code. Use the GitHub button on any app card.</p>
+          <div class="mini-terminal">
+<pre><code><span class="t-dim"># clone an app repo</span>
+git clone https://github.com/YOUR_GITHUB_USERNAME/camops.git
+cd camops
+open CamOps.app</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <div class="brand-name">FREE<span class="accent">SILICON</span></div>
+        <p class="muted small">FreeSilicon — Apple Silicon apps by mbark foudda.</p>
+      </div>
+      <div class="footer-right">
+        <a id="githubProfileLink3" href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank" rel="noopener">GitHub</a>
+        <a href="#apps">Apps</a>
+        <a href="#install">Install</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span class="muted small">© <span id="year"></span> mbark foudda. FreeSilicon.</span>
+      <span class="muted small mono">made with &lt;code/&gt;</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
